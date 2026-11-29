@@ -1,0 +1,17 @@
+scenario,level,blocked,feasible,objective
+baseline,baseline,0,True,22.0
+light_seed1,light,50,True,22.0
+light_seed2,light,50,True,22.0
+light_seed3,light,50,True,22.0
+light_seed4,light,50,True,22.0
+light_seed5,light,50,True,22.0
+medium_seed1,medium,150,True,22.0
+medium_seed2,medium,150,True,22.0
+medium_seed3,medium,150,True,22.0
+medium_seed4,medium,150,True,22.0
+medium_seed5,medium,150,True,22.0
+heavy_seed1,heavy,300,False,
+heavy_seed2,heavy,300,True,24.0
+heavy_seed3,heavy,300,True,24.0
+heavy_seed4,heavy,300,True,22.0
+heavy_seed5,heavy,300,False,

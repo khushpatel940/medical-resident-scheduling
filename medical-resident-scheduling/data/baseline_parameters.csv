@@ -1,0 +1,7 @@
+rotation,required_months,min_staffing,max_staffing,high_workload
+ICU,2,2,3,1
+ED,2,2,3,1
+Wards,3,3,4,1
+IM,2,2,3,0
+Clinic,1,1,2,0
+Elective,2,2,2,0

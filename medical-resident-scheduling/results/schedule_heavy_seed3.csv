@@ -1,0 +1,13 @@
+,Month 1,Month 2,Month 3,Month 4,Month 5,Month 6,Month 7,Month 8,Month 9,Month 10,Month 11,Month 12
+Resident 1,Wards,IM,Wards,ED,Clinic,ICU,IM,Wards,ED,Elective,ICU,Elective
+Resident 2,Wards,Elective,ICU,Wards,Elective,ED,IM,ED,Clinic,Wards,IM,ICU
+Resident 3,Elective,ICU,ICU,IM,Wards,Wards,Clinic,Wards,ED,IM,ED,Elective
+Resident 4,IM,Wards,IM,Wards,Elective,ED,ICU,Clinic,Wards,ED,Elective,ICU
+Resident 5,Clinic,Wards,Wards,Elective,Wards,Elective,ED,ICU,IM,ICU,IM,ED
+Resident 6,Elective,ICU,Elective,Wards,IM,Wards,Wards,IM,ICU,ED,Clinic,ED
+Resident 7,ED,ED,Elective,ICU,IM,ICU,Wards,Elective,Wards,IM,Wards,Clinic
+Resident 8,ICU,Clinic,Wards,Elective,ICU,Wards,Elective,ED,IM,Wards,ED,IM
+Resident 9,Wards,Wards,IM,ED,ED,Elective,Elective,IM,ICU,Clinic,ICU,Wards
+Resident 10,IM,ED,Clinic,ICU,ED,IM,Wards,ICU,Elective,Wards,Elective,Wards
+Resident 11,ED,IM,ED,Clinic,ICU,IM,ICU,Elective,Wards,Elective,Wards,Wards
+Resident 12,ICU,Elective,ED,IM,Wards,Clinic,ED,Wards,Elective,ICU,Wards,IM
